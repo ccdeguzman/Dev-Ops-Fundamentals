@@ -14,15 +14,14 @@ To develop a deep, practical understanding of DevSecOps that strengthens my engi
 ## File Structure
 ```
 ├── docker/
-│    ├── notes.md
-│    ├── examples/
+│    ├── Intro_to_Containers.md
+│    ├── Running_Containers.md 
 │    └── exercises/
 ├── kubernetes/
 │    ├── notes.md
 │    ├── manifests/
 │    └── exercises/
+├── Commands.md
 ```
 ## Tools and Technologies 
-- Docker
-- Kubernetes
-- Terraform
+Docker, Kubernetes, Terraform, NodeJs

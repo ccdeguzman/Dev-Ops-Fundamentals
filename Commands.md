@@ -9,6 +9,10 @@ Replace the NAME with one of the NAME listed in the installed environement:
 `wsl --set-default NAME` OR `wsl -s NAME`
 example: `wsl --set-default Ubuntu` OR `wsl -s Ubuntu`
 
+### Node JS
+- To find version of Node JS
+`node --version`
+
 ### Docker Labspace
 Temporary Lab Environment
 1. Start the labspace:
@@ -20,16 +24,6 @@ Go to http://localhost:3030 to access the lab environment.
 When you're done, stop and remove the lab environment with:
 `docker compose -p labspace down`
 This workflow lets you quickly launch a Docker lab environment for experimentation and learning.
-
-### Inspect Running Containers
-- See all running container:
-`docker ps`
-- To see the container's log output:
-Replace 'IMAGE' with actual IMAGE name
-`docker logs IMAGE`
-- Follow logs in real time:
-`docker logs -f IMAGE`
-- Press CTRL+C to stop following the logs
 
 ### Stop and Remoce Containers
 - Once done with container, stop it:
