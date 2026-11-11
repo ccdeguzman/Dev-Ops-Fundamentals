@@ -10,18 +10,22 @@
     4. Introduce the Docker build process by creating a simple Dockerfile and building a custom Docker image.
 4. Get help with the CLI
 
-# Running Containers Using Docker
+# Docker: Running My First Nginx Container
+**Lab:** Running Nginx in Docker
+**Exercise:** Creating and Managing an Nginx Container
+**Hands-On Docker:** Nginx Web Server
 ## nginx
 is a free, open-source high-performance HTTP web server, reverse proxy, load balancer, content cache, and mail proxy server.
 ```
-docker pull nginx   <-- To download nginx
+docker pull nginx   <-- To download nginx image from Docker Hub
 
-docker run nginx    <-- To see logs from containers that are running
+docker run nginx    <-- Starts an nginx container. You get to see container's logs in the terminal
 
 docker run -d nginx <-- -d means container runs in DETACH mode
 
-docker kill 'NAME'  <-- This immediately stops one or more running container. Replace 'NAME' with actual container name with the quotes
+docker kill 'NAME'  <-- This immediately stops one or more running container. Replace 'NAME' with actual container name without the quotes
 
+---Creates a container named web-server and runs it in the background. Maps host port 8080 to container port 80---
 docker run -d -p 8080:80 --name web-server nginx
 
 curl http://localhost:8080 OR go to the browser and search http://localhost:8080
