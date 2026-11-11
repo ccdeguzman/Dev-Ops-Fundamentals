@@ -13,11 +13,11 @@ To develop a deep, practical understanding of DevSecOps that strengthens my engi
 
 ## File Structure
 ```
-├── docker/
+├── Docker/
 │    ├── Intro_to_Containers.md
 │    ├── Running_Containers.md 
 │    └── exercises/
-├── kubernetes/
+├── Kubernetes/
 │    ├── notes.md
 │    ├── manifests/
 │    └── exercises/
