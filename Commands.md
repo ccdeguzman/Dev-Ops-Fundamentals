@@ -25,7 +25,7 @@ When you're done, stop and remove the lab environment with:
 `docker compose -p labspace down`
 This workflow lets you quickly launch a Docker lab environment for experimentation and learning.
 
-### Stop and Remoce Containers
+### Stop and Remove Containers
 - Once done with container, stop it:
 Replace 'IMAGE' with actual IMAGE name
 `docker stop NAME`
@@ -33,4 +33,4 @@ The container still exists after being stopped-it's just not running anymore. Ch
 `docker ps -a`
 The `-a` flag shows all containers, including stopped ones.
 - To remove the container entirely:
-`docker rm NAME` 
+`docker rm NAME`

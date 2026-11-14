@@ -10,11 +10,11 @@
     4. Introduce the Docker build process by creating a simple Dockerfile and building a custom Docker image.
 4. Get help with the CLI
 
-# Docker: Running My First Nginx Container
+## Docker: Running My First Nginx Container
 **Lab:** Running Nginx in Docker
 **Exercise:** Creating and Managing an Nginx Container
 **Hands-On Docker:** Nginx Web Server
-## nginx
+### nginx
 is a free, open-source high-performance HTTP web server, reverse proxy, load balancer, content cache, and mail proxy server.
 ```
 docker pull nginx   <-- To download nginx image from Docker Hub

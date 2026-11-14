@@ -1,5 +1,5 @@
 # Developer Notes
-Things I learned as I learned the materials
+Things I learned as I go through the materials
 
 ### Docker
 
