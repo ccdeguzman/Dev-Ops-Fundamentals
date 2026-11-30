@@ -1,5 +1,5 @@
-# Learning Docker and Kubernetes 
-A personal repository documenting my progress through the Packt DevSecOps course, with a focus on mastering Docker, Kubernetes, and secure software delivery practices.
+# Objective
+A personal repository documenting my hands-on journey into Docker, Kubernetes, and DevSecOps through the Packt DevSecOps course, LabEx Learn DevOps, and AWS workshops. It serves as a collection of labs, notes, and projects focused on containerization, orchestration, CI/CD, cloud-native technologies, and secure software delivery.
 
 ## Developer
 Christian de Guzman
@@ -13,15 +13,22 @@ To develop a deep, practical understanding of DevSecOps that strengthens my engi
 
 ## File Structure
 ```
+├── AWS/
 ├── Docker/
+│    ├──Labs/
+│    │  ├── Lab1/
+│    │  │   ├── Docker_CLI.md
+│    │  │   ├── NGINX.md
+│    │  ├── Lab2/
 │    ├── Intro_to_Containers.md
-│    ├── Running_Containers.md 
+│    ├── Running_Containers.md
 │    └── exercises/
 ├── Kubernetes/
 │    ├── notes.md
 │    ├── manifests/
 │    └── exercises/
+├── LabEx/
 ├── Commands.md
 ```
-## Tools and Technologies 
+## Tools and Technologies
 Docker, Kubernetes, Terraform, NodeJs
